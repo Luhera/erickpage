@@ -1,3 +1,5 @@
+"use client";
+
 import erickimg from "../../../public/fotos-perfil/WhatsApp Image 2025-05-28 at 14.22.00 (1).jpeg";
 import Image from "next/image";
 

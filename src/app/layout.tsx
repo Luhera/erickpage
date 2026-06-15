@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Script from "next/script";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,10 +28,26 @@ export default function RootLayout({
       <head>
         <link rel="icon" href="/favicon/favicon.ico" />
       </head>
+
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={${geistSans.variable} ${geistMono.variable} antialiased}
       >
         {children}
+
+        {/* ✅ Google tag */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=AW-388573301"
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-388573301');
+          `}
+        </Script>
+
       </body>
     </html>
   );
