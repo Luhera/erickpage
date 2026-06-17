@@ -21,11 +21,7 @@ export function About() {
             Sobre
           </h2>
           <p className="text-[#F0E68C] leading-relaxed mb-6">
-            Olá, sou Erick Heraclio, advogado formado em 2024 pela Faculdade
-            Nova Roma, e atuo com um compromisso firme: oferecer uma advocacia
-            ética, empática e verdadeiramente próxima de quem precisa. Acredito
-            que cada pessoa traz consigo uma história única — por isso, minha
-            atuação é sempre técnica, mas também humanizada e individualizada.
+            Olá, sou Erick Heraclio, advogado formado em 2024 pela Faculdade Nova Roma, Pós-Graduado em Prática Criminal e atuo com um compromisso firme: oferecer uma advocacia ética, empática e verdadeiramente próxima de quem precisa. Acredito que cada pessoa traz consigo uma história única — por isso, minha atuação é sempre técnica, mas também humanizada e individualizada.
           </p>
           <h3 className="text-2xl font-serif text-[#FFD700] mb-2">Missão</h3>
           <p className="text-[#F0E68C] leading-relaxed mb-6">

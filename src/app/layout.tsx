@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
 import Script from "next/script";
+import "./globals.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,31 +23,32 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const googleAdsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID;
+
   return (
-    <html className="scroll-smooth" lang="en">
+    <html className="scroll-smooth" lang="pt-BR">
       <head>
         <link rel="icon" href="/favicon/favicon.ico" />
-      </head>
 
-      <body
-        className={${geistSans.variable} ${geistMono.variable} antialiased}
-      >
-        {children}
-
-        {/* ✅ Google tag */}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-388573301"
+          src={`https://www.googletagmanager.com/gtag/js?id=${googleAdsId}`}
           strategy="afterInteractive"
         />
-        <Script id="google-tag" strategy="afterInteractive">
+
+        <Script id="google-ads" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'AW-388573301');
+            gtag('config', '${googleAdsId}');
           `}
         </Script>
+      </head>
 
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
+        {children}
       </body>
     </html>
   );
