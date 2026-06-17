@@ -39,7 +39,7 @@ export function Services() {
     // Google Ads Conversion
     if (window.gtag) {
       window.gtag("event", "conversion", {
-        send_to: `${googleAdsId}/COLE_AQUI_SEU_LABEL_DE_CONVERSAO`,
+        send_to: `${googleAdsId}/u3bWCNeQxsAcEPXQpLkB`,
       });
     }
 
