@@ -26,25 +26,15 @@ export function Services() {
     slidesToScroll: 1,
   });
 
-  const whatsappNumber =
-    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "";
-
-  const whatsappMessage =
-    process.env.NEXT_PUBLIC_WHATSAPP_MESSAGE || "";
-
-  const googleAdsId =
-    process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || "";
-
   const handleWhatsappClick = (title: string) => {
-    // Google Ads Conversion
     if (window.gtag) {
       window.gtag("event", "conversion", {
-        send_to: `${googleAdsId}/u3bWCNeQxsAcEPXQpLkB`,
+        send_to: "AW-388573301/u3bWCNeQxsAcEPXQpLkB",
       });
     }
 
-    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-      `${whatsappMessage} (${title})`
+    const whatsappUrl = `https://wa.me/558199144073?text=${encodeURIComponent(
+      `Olá vim pelo site e gostaria de mais informações sobre ${title}`
     )}`;
 
     window.open(
